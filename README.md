@@ -1,19 +1,15 @@
 # Brendan Boyle
 
-I build and evaluate AI tools on Apple Silicon. I also build small apps for everyday use, from a shared meal log to a science lesson a child can explore by touch.
+I’m a software engineering director at Fidelity, where I lead the technical work of three teams and design systems that use machine learning to route U.S. equity orders. Outside work, I build and evaluate AI tools on Apple Silicon and make small apps for everyday use.
 
-## Local AI on a Mac
+## AI tools on Apple Silicon
 
-In **MLX Harness Adapter**, I trained a language model by letting it use tools and checking whether it finished each task. In one evaluation on 150 held-out tasks, the base model solved 72 and the adapter solved 100. The repository includes the adapter, task list, and evaluation limits. [Code and results](https://github.com/brendanboyle87/local-apple-harness-adapter#results-and-downloads)
+I built MLX Harness Adapter to reproduce Harness Hub’s online reinforcement learning method, training an adapter for the Pi coding agent on a single M4 Max. With one attempt per task, the model passed 100 of 150 held-out tasks, matching the published adapter’s score. The base model passed 72. [Original method on Hugging Face](https://huggingface.co/blog/harness-hub/harness-adapters) · [Code and results](https://github.com/brendanboyle87/local-apple-harness-adapter#results-and-downloads)
 
-I contribute to other projects in this space, too. In Songe, I fixed a handoff so training waits for llama.cpp to release memory. In Tether, I added JSON reports so evaluation results can feed into other tools. [Songe change](https://github.com/sous-labs/songe/pull/290) · [Tether change](https://github.com/chizy7/tether/pull/64)
+## Apps for everyday use
 
-## Apps you can explore
+* Little Explorer Club answers science questions for curious kids who can’t read yet. I built a Codex skill that takes a question, creates a narrated activity kids can explore by touch, then tests and deploys it from the same prompt. [See the Codex skill](https://github.com/brendanboyle87/little-explorer-club/blob/main/.agents/skills/create-experience/SKILL.md) · [Watch the transformer lesson](https://github.com/brendanboyle87/little-explorer-club/blob/main/docs/demo/power-line-transformer.mp4)
+* Daily Fuel lets caregivers share favorite meals, log portions, and see the same daily total. [See it in use](https://github.com/brendanboyle87/daily-fuel#see-daily-fuel-in-use)
+* GhostMe tracks subscription cancellations and account-deletion requests from owner approval through follow-up. [Run the local demo](https://github.com/brendanboyle87/ghostme#run-the-synthetic-demo)
 
-- **Little Explorer Club** turns science questions into narrated activities. In one lesson, you peek inside a transformer, watch the magnetic field reverse, and light a house. [Watch the lesson](https://github.com/brendanboyle87/little-explorer-club#little-explorer-club)
-- **Daily Fuel** lets two caregivers share a food log. One can save a meal as a favorite and the other can reuse it, adjust the portion, and see the same daily total. [See the three user flows](https://github.com/brendanboyle87/daily-fuel#see-daily-fuel-in-use)
-- **GhostMe** helps work through unwanted subscriptions and account-deletion requests. Its local demo lets you follow a case from a simulated inbox through owner approval and follow-up. [Run the demo](https://github.com/brendanboyle87/ghostme#run-the-synthetic-demo)
-
-One of my earlier projects, **SealCORI**, used a guided questionnaire to help people in Massachusetts prepare record-sealing paperwork. [Historical project](https://github.com/brendanboyle87/seal-cori)
-
-I also write about software engineering at [brendanjboyle.com](https://www.brendanjboyle.com/).
+[Connect on LinkedIn](https://www.linkedin.com/in/brendanboyle87/)
